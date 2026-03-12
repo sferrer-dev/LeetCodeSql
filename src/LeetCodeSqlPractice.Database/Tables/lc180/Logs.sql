@@ -1,0 +1,5 @@
+CREATE TABLE lc180.Logs
+(
+    id  INT NOT NULL PRIMARY KEY,
+    num INT NULL
+);
